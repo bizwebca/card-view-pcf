@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest>
+  <control namespace="BizWeb" constructor="CardViewPCF" version="1.0.0" display-name-key="Control_Display" description-key="Control_Desc" control-type="virtual">
+    <external-service-usage enabled="false"></external-service-usage>
+
+    <data-set name="records" display-name-key="Records_Display" cds-data-set-options="displayCommandBar:true;displayViewSelector:true">
+    </data-set>
+
+    <property name="groupColumn" display-name-key="Prop_groupColumn" description-key="Prop_groupColumn_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="titleColumn" display-name-key="Prop_titleColumn" description-key="Prop_titleColumn_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="subtitleColumn" display-name-key="Prop_subtitleColumn" description-key="Prop_subtitleColumn_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="recordIdColumn" display-name-key="Prop_recordIdColumn" description-key="Prop_recordIdColumn_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="cardColumns" display-name-key="Prop_cardColumns" description-key="Prop_cardColumns_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="ownerColumn" display-name-key="Prop_ownerColumn" description-key="Prop_ownerColumn_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="dueDateColumn" display-name-key="Prop_dueDateColumn" description-key="Prop_dueDateColumn_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="priorityColumn" display-name-key="Prop_priorityColumn" description-key="Prop_priorityColumn_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="highPriorityValues" display-name-key="Prop_highPriorityValues" description-key="Prop_highPriorityValues_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="metricColumn" display-name-key="Prop_metricColumn" description-key="Prop_metricColumn_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="columnOrder" display-name-key="Prop_columnOrder" description-key="Prop_columnOrder_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="hiddenColumns" display-name-key="Prop_hiddenColumns" description-key="Prop_hiddenColumns_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="groupColors" display-name-key="Prop_groupColors" description-key="Prop_groupColors_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="priorityColors" display-name-key="Prop_priorityColors" description-key="Prop_priorityColors_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="cardColorBy" display-name-key="Prop_cardColorBy" description-key="Prop_cardColorBy_Desc" of-type="Enum" usage="input" required="false" default-value="group">
+      <value name="group" display-name-key="Val_cardColorBy_group" description-key="Val_cardColorBy_group">group</value>
+      <value name="priority" display-name-key="Val_cardColorBy_priority" description-key="Val_cardColorBy_priority">priority</value>
+      <value name="due" display-name-key="Val_cardColorBy_due" description-key="Val_cardColorBy_due">due</value>
+      <value name="none" display-name-key="Val_cardColorBy_none" description-key="Val_cardColorBy_none">none</value>
+    </property>
+    <property name="accentColorColumn" display-name-key="Prop_accentColorColumn" description-key="Prop_accentColorColumn_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="defaultSort" display-name-key="Prop_defaultSort" description-key="Prop_defaultSort_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="manualSortColumn" display-name-key="Prop_manualSortColumn" description-key="Prop_manualSortColumn_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="defaultLayout" display-name-key="Prop_defaultLayout" description-key="Prop_defaultLayout_Desc" of-type="Enum" usage="input" required="false" default-value="board">
+      <value name="board" display-name-key="Val_defaultLayout_board" description-key="Val_defaultLayout_board">board</value>
+      <value name="cards" display-name-key="Val_defaultLayout_cards" description-key="Val_defaultLayout_cards">cards</value>
+      <value name="list" display-name-key="Val_defaultLayout_list" description-key="Val_defaultLayout_list">list</value>
+      <value name="timeline" display-name-key="Val_defaultLayout_timeline" description-key="Val_defaultLayout_timeline">timeline</value>
+    </property>
+    <property name="density" display-name-key="Prop_density" description-key="Prop_density_Desc" of-type="Enum" usage="input" required="false" default-value="comfortable">
+      <value name="compact" display-name-key="Val_density_compact" description-key="Val_density_compact">compact</value>
+      <value name="comfortable" display-name-key="Val_density_comfortable" description-key="Val_density_comfortable">comfortable</value>
+      <value name="detailed" display-name-key="Val_density_detailed" description-key="Val_density_detailed">detailed</value>
+    </property>
+    <property name="themeMode" display-name-key="Prop_themeMode" description-key="Prop_themeMode_Desc" of-type="Enum" usage="input" required="false" default-value="auto">
+      <value name="auto" display-name-key="Val_themeMode_auto" description-key="Val_themeMode_auto">auto</value>
+      <value name="light" display-name-key="Val_themeMode_light" description-key="Val_themeMode_light">light</value>
+      <value name="dark" display-name-key="Val_themeMode_dark" description-key="Val_themeMode_dark">dark</value>
+    </property>
+    <property name="pageSize" display-name-key="Prop_pageSize" description-key="Prop_pageSize_Desc" of-type="Whole.None" usage="input" required="false" default-value="100" />
+    <property name="staleDays" display-name-key="Prop_staleDays" description-key="Prop_staleDays_Desc" of-type="Whole.None" usage="input" required="false" default-value="30" />
+    <property name="kpis" display-name-key="Prop_kpis" description-key="Prop_kpis_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="quickActions" display-name-key="Prop_quickActions" description-key="Prop_quickActions_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="allowCreate" display-name-key="Prop_allowCreate" description-key="Prop_allowCreate_Desc" of-type="Enum" usage="input" required="false" default-value="yes">
+      <value name="yes" display-name-key="Val_yes" description-key="Val_yes">yes</value>
+      <value name="no" display-name-key="Val_no" description-key="Val_no">no</value>
+    </property>
+    <property name="allowEdit" display-name-key="Prop_allowEdit" description-key="Prop_allowEdit_Desc" of-type="Enum" usage="input" required="false" default-value="yes">
+      <value name="yes" display-name-key="Val_yes" description-key="Val_yes">yes</value>
+      <value name="no" display-name-key="Val_no" description-key="Val_no">no</value>
+    </property>
+    <property name="allowDelete" display-name-key="Prop_allowDelete" description-key="Prop_allowDelete_Desc" of-type="Enum" usage="input" required="false" default-value="yes">
+      <value name="yes" display-name-key="Val_yes" description-key="Val_yes">yes</value>
+      <value name="no" display-name-key="Val_no" description-key="Val_no">no</value>
+    </property>
+    <property name="allowClone" display-name-key="Prop_allowClone" description-key="Prop_allowClone_Desc" of-type="Enum" usage="input" required="false" default-value="yes">
+      <value name="yes" display-name-key="Val_yes" description-key="Val_yes">yes</value>
+      <value name="no" display-name-key="Val_no" description-key="Val_no">no</value>
+    </property>
+    <property name="allowBulk" display-name-key="Prop_allowBulk" description-key="Prop_allowBulk_Desc" of-type="Enum" usage="input" required="false" default-value="yes">
+      <value name="yes" display-name-key="Val_yes" description-key="Val_yes">yes</value>
+      <value name="no" display-name-key="Val_no" description-key="Val_no">no</value>
+    </property>
+    <property name="configJson" display-name-key="Prop_configJson" description-key="Prop_configJson_Desc" of-type="Multiple" usage="input" required="false" />
+
+    <resources>
+      <code path="index.ts" order="1" />
+      <platform-library name="React" version="16.14.0" />
+      <platform-library name="Fluent" version="9.46.2" />
+      <css path="css/CardViewPCF.css" order="1" />
+      <resx path="strings/CardViewPCF.1033.resx" version="1.0.0" />
+    </resources>
+
+    <feature-usage>
+      <uses-feature name="WebAPI" required="true" />
+      <uses-feature name="Utility" required="true" />
+    </feature-usage>
+  </control>
+</manifest>
