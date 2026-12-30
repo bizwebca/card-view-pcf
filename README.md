@@ -79,7 +79,9 @@ dotnet build solution/CardViewPCFSolution.cdsproj -c Release -p:SolutionPackageT
 
 The managed and unmanaged solutions are written to `solution/bin/Release`.
 
-## Copyright
+## License
+
+Free to install and use, including at work. You may not sell or republish it. See [LICENSE](LICENSE).
 
 Copyright (c) 2026 BizWeb Design Inc. All rights reserved.
 
